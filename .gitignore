@@ -1,0 +1,48 @@
+# Python / venv
+venv/
+.venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.coverage
+coverage.xml
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Go binaries и временные файлы
+bin/
+validator
+migrator
+validator.exe
+migrator.exe
+*.out
+*.test
+go.work
+
+# Тестовые сгенерированные файлы (мигрированные конфиги и т.п.)
+tests/data/*migrated*.yaml
+tests/data/new*.yaml
+tests/data/temp*.yaml
+tests/data/*.tmp
+
+# IDE и редакторы
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Логи и временные файлы
+*.log
+*.tmp
+*.bak
+*.backup
+
+# Misc
+*.sublime-project
+*.sublime-workspace
